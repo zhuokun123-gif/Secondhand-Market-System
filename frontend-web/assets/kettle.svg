@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Used kettle">
+  <rect width="640" height="420" fill="#edf3f3"/>
+  <path d="M214 146h190c44 0 80 36 80 80v24c0 60-49 109-109 109H252c-60 0-109-49-109-109v-24c0-44 27-80 71-80z" fill="#d9dde2"/>
+  <path d="M404 176h68c50 0 74 74 30 104l-42 29" fill="none" stroke="#53616e" stroke-width="22" stroke-linecap="round"/>
+  <path d="M152 212l-66 30c-15 7-15 28 0 35l66 30" fill="none" stroke="#53616e" stroke-width="22" stroke-linecap="round"/>
+  <rect x="236" y="88" width="152" height="58" rx="28" fill="#53616e"/>
+  <path d="M270 174h98" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".7"/>
+  <circle cx="446" cy="112" r="34" fill="#e36f55"/>
+</svg>

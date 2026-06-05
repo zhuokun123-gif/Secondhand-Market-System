@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Used bicycle">
+  <rect width="640" height="420" fill="#f4f0e8"/>
+  <circle cx="204" cy="286" r="76" fill="none" stroke="#34404a" stroke-width="18"/>
+  <circle cx="452" cy="286" r="76" fill="none" stroke="#34404a" stroke-width="18"/>
+  <path d="M204 286l82-114 76 114H204zm158 0l-38-156h66l62 156M286 172h104" fill="none" stroke="#e36f55" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M296 132h64M388 132h46M254 132h-46" stroke="#34404a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M196 114h78" stroke="#7a8b5f" stroke-width="18" stroke-linecap="round"/>
+  <path d="M146 340h374" stroke="#d7cfbf" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="512" cy="116" r="34" fill="#7a8b5f"/>
+</svg>

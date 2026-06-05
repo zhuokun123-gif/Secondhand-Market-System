@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Used monitor">
+  <rect width="640" height="420" fill="#eef2ea"/>
+  <rect x="92" y="62" width="456" height="268" rx="22" fill="#26343f"/>
+  <rect x="124" y="94" width="392" height="202" rx="10" fill="#d7e7e0"/>
+  <path d="M150 122h340v148H150z" fill="#aac7bc"/>
+  <path d="M180 150h156v18H180zm0 36h248v12H180zm0 26h190v12H180z" fill="#35505a" opacity=".75"/>
+  <rect x="376" y="150" width="86" height="86" rx="14" fill="#f2c14e"/>
+  <path d="M286 330h68v44h-68z" fill="#546371"/>
+  <rect x="226" y="374" width="188" height="18" rx="9" fill="#546371"/>
+</svg>

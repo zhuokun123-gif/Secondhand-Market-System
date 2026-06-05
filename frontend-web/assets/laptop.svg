@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Used laptop">
+  <rect width="640" height="420" fill="#eef3f8"/>
+  <rect x="96" y="70" width="448" height="252" rx="18" fill="#2f3b48"/>
+  <rect x="122" y="94" width="396" height="204" rx="8" fill="#d9e8f6"/>
+  <path d="M134 120h372v178H134z" fill="#c6d9e8"/>
+  <path d="M164 148h128v16H164zm0 34h228v12H164zm0 24h188v12H164z" fill="#44606f" opacity=".8"/>
+  <rect x="328" y="146" width="146" height="98" rx="10" fill="#88b6c9"/>
+  <path d="M70 322h500l38 42c8 9 2 24-10 24H42c-12 0-18-15-10-24z" fill="#405060"/>
+  <path d="M250 336h140l12 20H238z" fill="#738395"/>
+  <circle cx="500" cy="120" r="36" fill="#f2c14e"/>
+</svg>
